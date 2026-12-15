@@ -106,7 +106,7 @@ G = glyphs(FONT, chars)
 os.makedirs(OUT, exist_ok=True)
 shutil.copy(os.path.join(GEN, 'style.css'), os.path.join(OUT, 'style.css'))
 shutil.copy(os.path.join(GEN, 'app.js'), os.path.join(OUT, 'app.js'))
-for f in ('favicon.svg', 'favicon.png', 'apple-touch-icon.png'): shutil.copy(os.path.join(GEN, f), os.path.join(OUT, f))
+for f in ('favicon.svg', 'favicon.png', 'apple-touch-icon.png', 'share.png'): shutil.copy(os.path.join(GEN, f), os.path.join(OUT, f))
 pdfs = {}
 for n in chapters:
     full, tl, yt = data[n]
