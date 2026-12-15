@@ -1,0 +1,39 @@
+Bere´shiyth|Genesis
+Shemowth|Exodus
+Wayiqra´|Leviticus
+Bemidbar|Numbers
+Debariym|Deuteronomy
+Yahowshuwa’|Joshua
+Shophetiym|Judges
+Ruwth|Ruth
+1 Shemuw´el|1 Samuel
+2 Shemuw´el|2 Samuel
+1 Melakiym|1 Kings
+2 Melakiym|2 Kings
+1 Dibrey Hayamiym|1 Chronicles
+2 Dibrey Hayamiym|2 Chronicles
+‘Ezra´|Ezra
+Nechemyah|Nehemiah
+`Esther|Esther
+`Iyowb|Job
+Mizmowr|Psalms
+Mishley|Proverbs
+Qoheleth|Ecclesiastes
+Shiyr Hashiyriym|Song of Songs
+Yesha’yahuw|Isaiah
+Yirmeyahuw|Jeremiah
+`Eykah|Lamentations
+Yechezqe´l|Ezekiel
+Daniye´l|Daniel
+Howshea’|Hosea
+Yow´el|Joel
+‘Amows|Amos
+‘Obadyah|Obadiah
+Yownah|Jonah
+Miykah|Micah
+Nachuwm|Nahum
+Chabaquwq|Habakkuk
+Tsephanyah|Zephaniah
+Chagay|Haggai
+Zekaryah|Zechariah
+Mal´akiy|Malachi

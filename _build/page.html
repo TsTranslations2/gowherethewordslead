@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="A reading website for the Hebrew Cepherym translated by T Haston, starting with Mizmowr (Psalms). Readers pick a book and chapter and switch between a full picto version, which shows each word's early Hebrew picto letters and their meaning, and a translit-only version. Deep teal header with gold picto lettering over a warm parchment reading column.">
+<meta name="description" content="{{DESC}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;600&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="{{ROOT}}favicon.svg?v={{V}}" type="image/svg+xml">
+<link rel="icon" href="{{ROOT}}favicon.png?v={{V}}" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ROOT}}apple-touch-icon.png">
+<link rel="stylesheet" href="{{ROOT}}style.css?v={{V}}">
+<script>try{if(localStorage.getItem('mode')==='tl')document.documentElement.classList.add('m-tl')}catch(e){}</script>
+</head>
+<body>
+{{SPRITE}}
+<nav class="band top"><div class="wrap"><a class="brand" href="{{ROOT}}index.html">T Haston Translations</a>{{MENU}}<a href="{{ROOT}}chart/index.html">Picto chart</a><a href="{{ROOT}}about/index.html">About</a></div></nav>
+{{BODY}}
+<footer class="band"><div class="wrap"><span>Translation © 2026 T Haston. Free to quote or use in artwork with credit to T Haston and a link to gowherethewordslead.com.</span><span>Hebrew text: Westminster Leningrad Codex (public domain), with Dead Sea Scroll readings where extant.</span></div></footer>
+<script src="{{ROOT}}app.js?v={{V}}"></script>
+</body>
+</html>
