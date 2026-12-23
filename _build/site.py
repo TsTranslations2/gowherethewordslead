@@ -117,7 +117,7 @@ for n in chapters:
     if yt: links.append(f'<a class="yt" href="{esc(yt)}" target="_blank" rel="noopener">▶ Listen to the read-along</a>')
     body = f'''<section class="band ch"><div class="wrap">
  <div class="head">
-  <div><h1>Mizmowr <span class="en">(Psalm)</span> {n}</h1><small>Translated by T Haston</small></div>
+  <div><a class="crumb" href="../index.html#chapters">← All Mizmowr chapters</a><h1>Mizmowr <span class="en">(Psalm)</span> {n}</h1><small>Translated by T Haston</small></div>
   <div class="seg" role="group" aria-label="Version"><button data-mode="full" aria-pressed="true">Full picto</button><button data-mode="tl" aria-pressed="false">Translit only</button></div>
   <div class="act">{''.join(links)}</div>
  </div>

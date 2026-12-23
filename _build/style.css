@@ -84,3 +84,5 @@ body{min-height:100vh;display:flex;flex-direction:column}body>footer{margin-top:
 .chart td.hb{font:500 30px/1 "Frank Ruhl Libre",serif;text-align:center}.chart td.nm{font-weight:600;white-space:nowrap}
 .chart tbody tr:nth-child(odd){background:var(--chip)}
 @media(max-width:600px){.chart th:nth-child(2),.chart td.hb{display:none}.chart svg.cg{height:34px}.chart td{padding:10px 6px}}
+.crumb{display:inline-block;font:600 14px/1 Inter,sans-serif;color:var(--sea);text-decoration:none;margin-bottom:10px;padding:7px 12px 7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--chip)}
+.crumb:hover{background:var(--sea);color:#fff;border-color:var(--sea)}
