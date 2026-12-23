@@ -82,7 +82,7 @@ LIVE = {'Mizmowr': 'mizmowr'}  # Hebrew name -> folder, for books on the site
 
 def menu(root):
     live = ''.join(f'<a href="{root}{LIVE[h]}/index.html">{esc(h)} <i>({esc(e)})</i></a>' for h, e in BOOKS if h in LIVE)
-    return f'<details class="dd"><summary>Cepherym</summary><div class="menu">{live}<a class="all" href="{root}index.html#books">All 39 Cepherym →</a></div></details>'
+    return f'<details class="dd"><summary>Sephariym</summary><div class="menu">{live}<a class="all" href="{root}index.html#books">All 39 Sephariym →</a></div></details>'
 VER = hashlib.md5((open(os.path.join(GEN, 'style.css')).read() + open(os.path.join(GEN, 'app.js')).read()).encode()).hexdigest()[:8]
 
 def page(title, desc, body, depth):
@@ -144,10 +144,10 @@ for i, (heb, en) in enumerate(BOOKS, 1):
     else:
         cards.append(f'<span class="bk"><b>{esc(heb)}</b><i>({esc(en)})</i><em>Coming</em></span>')
 idx = open(os.path.join(GEN, 'home.html')).read().replace('{{MARK}}', pw('myrpx', 'big')).replace('{{BOOKS}}', ''.join(cards))
-open(os.path.join(OUT, 'index.html'), 'w').write(page("T Haston Translations: Go Where the Words Lead", 'The Hebrew Cepherym translated by T Haston, word by word in Hebrew order, with full picto and translit-only versions.', idx, 0))
+open(os.path.join(OUT, 'index.html'), 'w').write(page("T Haston Translations: Go Where the Words Lead", 'The Hebrew Sephariym translated by T Haston, word by word in Hebrew order, with full picto and translit-only versions.', idx, 0))
 ab = open(os.path.join(GEN, 'about.html')).read()
 os.makedirs(os.path.join(OUT, 'about'), exist_ok=True)
-open(os.path.join(OUT, 'about', 'index.html'), 'w').write(page("About · T Haston Translations", 'How T Haston translates the Hebrew Cepherym and how to read the full picto and translit-only versions.', ab, 1))
+open(os.path.join(OUT, 'about', 'index.html'), 'w').write(page("About · T Haston Translations", 'How T Haston translates the Hebrew Sephariym and how to read the full picto and translit-only versions.', ab, 1))
 rows = [l.split('\t') for l in open(os.path.join(GEN, 'chart.tsv')).read().strip().split('\n')]
 tr = ''.join(f'<tr><td>{pw(k, "cg")}</td><td class="hb" lang="he">{h}</td><td class="nm">{esc(nm)}</td><td>{esc(m)}</td></tr>' for k, h, nm, m in rows)
 ch = f'''<header class="band hero slim"><div class="wrap"><div><h1>Picto chart</h1><p class="meaning">The early Hebrew letters and what each one pictures.</p></div></div></header>
