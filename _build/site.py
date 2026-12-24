@@ -28,7 +28,17 @@ def load(fn):
             while s and rs:
                 if len(rs[0][1]) <= s: s -= len(rs[0][1]); rs.pop(0)
                 else: rs[0][1] = rs[0][1][s:]; s = 0
+            # a note typed on a new line inside the verse's paragraph becomes its own note box
+            notes = []
+            for i, (k, t) in enumerate(rs):
+                j = t.find('\nTranslator note:')
+                if j >= 0:
+                    rest = [[k, t[j + len('\nTranslator note:'):].lstrip()]] + rs[i+1:]
+                    notes = [r for r in rest if r[1]]
+                    rs = rs[:i] + ([[k, t[:j]]] if t[:j] else [])
+                    break
             items.append(('v', int(m.group(1)), rs))
+            if notes: items.append(('n', None, notes))
         elif txt.startswith('Translator note'):
             t = rs[0][1].replace('Translator note:', '', 1).lstrip()
             rs[0][1] = t
