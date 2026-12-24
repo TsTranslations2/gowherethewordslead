@@ -31,10 +31,11 @@ def load(fn):
             # a note typed on a new line inside the verse's paragraph becomes its own note box
             notes = []
             for i, (k, t) in enumerate(rs):
-                j = t.find('\nTranslator note:')
+                j = t.find('\nTranslator note')
                 if j >= 0:
-                    rest = [[k, t[j + len('\nTranslator note:'):].lstrip()]] + rs[i+1:]
-                    notes = [r for r in rest if r[1]]
+                    notes = [r[:] for r in [[k, t[j + len('\nTranslator note'):]]] + rs[i+1:]]
+                    while notes and not notes[0][1].lstrip(': '): notes.pop(0)  # colon may be its own run
+                    if notes: notes[0][1] = notes[0][1].lstrip(': ')
                     rs = rs[:i] + ([[k, t[:j]]] if t[:j] else [])
                     break
             items.append(('v', int(m.group(1)), rs))
